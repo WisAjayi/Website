@@ -57,7 +57,7 @@ body {
   }
 
   @media (max-width: 1250px) {
-    .pricing-container {
+    .container {
       flex-direction: column;
       height: 100%;
     }
