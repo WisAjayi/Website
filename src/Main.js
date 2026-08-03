@@ -1,9 +1,9 @@
 
 import React, { useContext } from 'react';
 import './css/Main.css';
-import img from './img/img.JPG';
 import { DarkModeContext } from './DarkModeContext';
 import DarkMode from './Darkmode';
+import BlackHoleEmbed from './BlackHoleEmbed';
 
 function Main() {
 
@@ -17,7 +17,7 @@ function Main() {
 
         <header className={`App-header ${isDarkMode ? 'dark-mode' : ''}`}>
 
-          <img src={img} className="App-logo" alt="logo" />
+          <BlackHoleEmbed />
 
 
           <div className='article-div'>
