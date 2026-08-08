@@ -32,9 +32,9 @@ function Footer() {
         <div className="footer-second">
             <p>Find me on </p>
             <ul className="footer-list">
-                <li><a href="https://github.com/WisAjayi" target="_blank" rel="noreferrer"> <AiFillGithub size={20} color={isDarkMode ? 'green' : 'black'} />  </a></li>
+                <li><a href="https://github.com/maximctrl" target="_blank" rel="noreferrer"> <AiFillGithub size={20} color={isDarkMode ? 'green' : 'black'} />  </a></li>
 
-                <form ref={formRef} action='mailto:@wisdomajayi@protonmail.com' method='post' encType='text/plain'>
+                <form ref={formRef} action='mailto:@wisdomaajayi@gmail.com' method='post' encType='text/plain'>
                 <li> <i  target="_blank" rel="noreferrer" onClick={handleIconClick}>  <IoMail size={20} color={isDarkMode ? 'green' : 'black'} /> </i> </li>
                
                 </form>

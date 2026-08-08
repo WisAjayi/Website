@@ -26,7 +26,7 @@ function Main() {
 
           <h2 className='heading'>Intro</h2>
           <p className='writing'>
-          I am Wisdom Ajayi. A Web & App Developer, Cyber Security Expert, Blockchain & Smart Contract Developer, Network engineer, Cloud solutions expert and Artist. 
+          Wisdom Ajayi. A Web & App Developer, Cyber Security Expert, Blockchain & Smart Contract Developer, Network engineer, Cloud solutions expert and Artist. 
           Over the years, I have honed my expertise in multiple disciplines, allowing me to tackle challenges and contribute to a wide range of projects. 
           With a strong commitment to continuous learning, I am driven to stay at the forefront of technological advancements and deliver exceptional results.
           </p>
@@ -42,7 +42,7 @@ function Main() {
             <br></br>
             <br></br>
             <p className='writing'> 
-            Proficient in HTML, CSS, JavaScript, and various front-end frameworks (such as React, Angular, and Vue.js). Experienced in back-end development using Node.js, Python, and PHP , etc. Skilled in developing responsive and user-friendly websites with a strong focus on performance optimization.
+            Proficient in HTML, CSS, JavaScript, and various front-end frameworks (such as React, Next.js, and Vue.js). Experienced in back-end development using Node.js, Python, and PHP , etc. Skilled in developing responsive and user-friendly websites with a strong focus on performance optimization.
             </p>
 
             </li>
@@ -59,7 +59,7 @@ function Main() {
             <br></br>
             <br></br>
             <p className='writing'>
-            Extensive experience in developing mobile applications for iOS and Android platforms using React Native and Flutter & Desktop Apps using C, C++ , Python, etc . Capable of creating intuitive and feature-rich applications that meet client requirements and deliver exceptional user experiences.
+            Extensive experience in developing mobile applications for iOS and Android platforms using React Native and Flutter & Desktop Apps using C, C++ , Python, etc .
             </p>
             </li>
 
@@ -102,7 +102,7 @@ function Main() {
             <br></br>
             <p className='writing'>
             Proficient in developing decentralized applications (DApps) using blockchain technologies such as Ethereum ( L1 & L2) and other blockchains ( We just have to read the documentation). Experienced in creating and auditing smart contracts to ensure their reliability, security, and compliance and gas optimisation.
-            I am able to write and work with smart contracts in Solidity, Vyper and Huff. 
+            I am able to write and work with smart contracts in Solidity, Vyper. 
             </p>
             </li>
 
@@ -143,22 +143,6 @@ function Main() {
             Strong knowledge of network protocols, routing, switching, and troubleshooting. Skilled in designing, implementing, and managing secure and scalable network infrastructures.
             </p>
             </li>
-
-            <br></br>
-            <br></br>
-
-
-
-
-            <li>
-            Cybersecurity: 
-            
-            <p className='writing'>
-            Deep understanding of cybersecurity principles and best practices, including threat analysis, vulnerability assessment, penetration testing, and incident response. Skilled in implementing security measures to protect digital assets, secure networks, and mitigate risks.
-            </p>
-
-            </li>
-
 
             <br></br>
             <br></br>

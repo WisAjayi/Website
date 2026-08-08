@@ -43,6 +43,18 @@ body {
     margin-bottom: 20px;
   }
 
+  .features button {
+    display: block;
+    margin: 8px auto 0;
+    background-color: grey;
+  }
+
+  .features button a {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+  }
+
   .plan-button {
     padding: 10px;
     background-color: #ff6600;
