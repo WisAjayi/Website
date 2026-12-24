@@ -21,6 +21,7 @@ const readingList = {
       { title: 'Deep Blue', author: 'Randy Wayne' },
       { title: 'Rabid', author: 'Bill Wasik' },
       { title: 'Beyond Stoicism', author: 'Gregory Lopez' },
+      { title: 'The Divine Comedy', author: 'Dante Alighieri' },
     ],
   },
   2027: {

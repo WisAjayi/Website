@@ -1,13 +1,11 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { AiFillGithub } from 'react-icons/ai';
-import { IoMail } from 'react-icons/io5';
-import { FiArrowUpRight, FiCopy, FiCheck, FiFolder } from 'react-icons/fi';
+import { FiArrowUpRight, FiFolder } from 'react-icons/fi';
 import './css/Contact.css';
 import Footer from './Footer';
 import Navbar from './Navbar';
 import { DarkModeProvider } from './DarkModeContext';
 
-const EMAIL = 'wisdomaajayi@gmail.com';
 const GITHUB_URL = 'https://github.com/Maximctrl';
 
 const githubProjects = [
@@ -40,27 +38,6 @@ function ProjectList({ projects }) {
 }
 
 function ContactContent() {
-  const [copied, setCopied] = useState(false);
-
-  const copyEmail = async () => {
-    try {
-      await navigator.clipboard.writeText(EMAIL);
-    } catch {
-      // Fallback for browsers that block the Clipboard API
-      const field = document.createElement('textarea');
-      field.value = EMAIL;
-      field.setAttribute('readonly', '');
-      field.style.position = 'absolute';
-      field.style.left = '-9999px';
-      document.body.appendChild(field);
-      field.select();
-      document.execCommand('copy');
-      document.body.removeChild(field);
-    }
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
-  };
-
   return (
     <main className="contact-page">
       <header className="contact-header">
@@ -71,22 +48,6 @@ function ContactContent() {
       </header>
 
       <div className="contact-grid">
-        <section className="contact-card">
-          <div className="contact-icon"><IoMail aria-hidden="true" /></div>
-          <h2 className="contact-card-title">Email</h2>
-          <p className="contact-card-text">The best way to reach me.</p>
-          <p className="contact-email">{EMAIL}</p>
-          <div className="contact-actions">
-            <a className="contact-btn contact-btn-primary" href={`mailto:${EMAIL}`}>
-              Send an email
-            </a>
-            <button type="button" className="contact-btn contact-btn-secondary" onClick={copyEmail}>
-              {copied ? <FiCheck aria-hidden="true" /> : <FiCopy aria-hidden="true" />}
-              {copied ? 'Copied' : 'Copy'}
-            </button>
-          </div>
-        </section>
-
         <section className="contact-card">
           <div className="contact-icon"><AiFillGithub aria-hidden="true" /></div>
           <h2 className="contact-card-title">GitHub</h2>
