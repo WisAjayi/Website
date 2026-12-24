@@ -43,6 +43,9 @@ useEffect(() => {
         <li className="nav-item">
           <Link to="/reading-list" target='_blank' rel="noreferrer" className="nav-link">Reading List</Link>
         </li>
+        <li className="nav-item">
+          <a href="https://photography.wisdomajayi.com/" target="_blank" rel="noopener noreferrer" className="nav-link">Photography</a>
+        </li>
       </ul>
     </nav>
 
