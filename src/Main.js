@@ -24,15 +24,24 @@ function Main() {
           <article className='article-start'>
 
 
-          <h2 className='heading'>Intro</h2>
+          <h2 className='heading'>About</h2>
+          <ul className='writing'>
+            <li>Python</li>
+            <li>C++</li>
+            <li>JavaScript</li>
+          </ul>
+
+          {/* Previous intro text (hidden for now)
           <p className='writing'>
-          Wisdom Ajayi. A Web & App Developer, Cyber Security Expert, Blockchain & Smart Contract Developer, Network engineer, Cloud solutions expert and Artist. 
-          Over the years, I have honed my expertise in multiple disciplines, allowing me to tackle challenges and contribute to a wide range of projects. 
+          Wisdom Ajayi. A Web & App Developer, Cyber Security Expert, Blockchain & Smart Contract Developer, Network engineer, Cloud solutions expert and Artist.
+          Over the years, I have honed my expertise in multiple disciplines, allowing me to tackle challenges and contribute to a wide range of projects.
           With a strong commitment to continuous learning, I am driven to stay at the forefront of technological advancements and deliver exceptional results.
           </p>
+          */}
           <br></br>
           <br></br>
 
+          {/* Skills section (hidden for now)
           <h2 className='heading'>Skills</h2>
 
           <div>
@@ -161,6 +170,7 @@ function Main() {
 
           </ul>
           </div>
+          */}
 
           </article>
           </div>
