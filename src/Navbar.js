@@ -1,10 +1,12 @@
 import React, { useState,useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import { FiMenu, FiX } from 'react-icons/fi';
 import './css/Navbar.css';
 
 
 const Navbar = () => {
 const [isSticky, setIsSticky] = useState(false);
+const [menuOpen, setMenuOpen] = useState(false);
 
 
 useEffect(() => {
@@ -25,12 +27,22 @@ useEffect(() => {
 
   return (
    
-    <nav className={`${isSticky ? 'navbar sticky' : 'navbar'}`}>
+    <nav className={`navbar ${isSticky ? 'sticky' : ''} ${menuOpen ? 'menu-open' : ''}`}>
 
       <div className="logo">
         <span className="logo-text">Wisdom Ajayi's Website</span>
       </div>
-      <ul className="nav-menu">
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+        aria-expanded={menuOpen}
+        aria-controls="nav-menu"
+        onClick={() => setMenuOpen(!menuOpen)}
+      >
+        {menuOpen ? <FiX aria-hidden="true" /> : <FiMenu aria-hidden="true" />}
+      </button>
+      <ul id="nav-menu" className="nav-menu" onClick={() => setMenuOpen(false)}>
         <li className="nav-item">
           <Link to="/" className="nav-link">Home</Link>
         </li>

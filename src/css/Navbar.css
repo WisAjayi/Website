@@ -50,3 +50,63 @@ transition: box-shadow 0.2s ease;
 .nav-link:hover {
     color: #000;
 }
+
+/* Menu button: hidden on wide screens */
+.nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    padding: 6px;
+    font-size: 26px;
+    line-height: 0;
+    color: #333;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.nav-toggle:hover {
+    background: #f3f3f3;
+}
+
+.nav-toggle:focus-visible {
+    outline: 2px solid #333;
+    outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .nav-toggle {
+        display: inline-flex;
+    }
+
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        margin: 8px 0 0;
+        padding: 8px 0 0;
+        border-top: 1px solid #eee;
+    }
+
+    .navbar.menu-open .nav-menu {
+        display: flex;
+    }
+
+    .nav-item {
+        margin-right: 0;
+    }
+
+    .nav-link {
+        display: block;
+        padding: 12px 4px;
+        font-size: 17px;
+    }
+}
