@@ -1,0 +1,102 @@
+.reading-container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+  min-height: 70vh;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.reading-title {
+  font-size: 50px;
+  font-weight: bold;
+  text-align: center;
+  margin: 0 0 30px;
+}
+
+.reading-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.reading-tab {
+  font: inherit;
+  font-size: 18px;
+  padding: 8px 24px;
+  border: 1px solid #ccc;
+  border-radius: 999px;
+  background: #fff;
+  color: #555;
+  cursor: pointer;
+}
+
+.reading-tab:hover {
+  color: #000;
+  border-color: #888;
+}
+
+.reading-tab.active {
+  background: #333;
+  border-color: #333;
+  color: #fff;
+}
+
+.reading-meta {
+  text-align: center;
+  color: #777;
+  margin: 0 0 24px;
+}
+
+.reading-books {
+  list-style: decimal;
+  padding-left: 2em;
+  margin: 0;
+}
+
+.reading-book {
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.reading-book:last-child {
+  border-bottom: none;
+}
+
+.book-title {
+  font-weight: bold;
+  color: #222;
+}
+
+.book-author {
+  color: #777;
+}
+
+.book-author::before {
+  content: ' — ';
+}
+
+.reading-empty {
+  text-align: center;
+  color: #777;
+  font-size: 18px;
+  margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+  .reading-title {
+    font-size: 36px;
+  }
+
+  .book-author {
+    display: block;
+    font-size: 16px;
+  }
+
+  .book-author::before {
+    content: '';
+  }
+}

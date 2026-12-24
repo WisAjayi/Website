@@ -1,9 +1,8 @@
 
-import React, { useContext,useRef } from 'react';
+import React, { useContext } from 'react';
 import "./css/Main.css"
 import { AiFillGithub } from "react-icons/ai";
 import { IoMail } from "react-icons/io5";
-import { BsTwitter } from "react-icons/bs";
 import { DarkModeContext } from './DarkModeContext';
 
 
@@ -12,15 +11,6 @@ function Footer() {
 
     const { isDarkMode } = useContext(DarkModeContext);
 
-    const formRef = useRef(null);
-
-    const handleIconClick = () => {
-      // Check if the form reference is available
-      if (formRef.current) {
-        // Submit the form programmatically
-        formRef.current.submit();
-      }
-    };
 
     return(
         <div className={`div-container ${isDarkMode ? 'dark-mode' : ''}`}>
@@ -32,13 +22,8 @@ function Footer() {
         <div className="footer-second">
             <p>Find me on </p>
             <ul className="footer-list">
-                <li><a href="https://github.com/maximctrl" target="_blank" rel="noreferrer"> <AiFillGithub size={20} color={isDarkMode ? 'green' : 'black'} />  </a></li>
-
-                <form ref={formRef} action='mailto:@wisdomaajayi@gmail.com' method='post' encType='text/plain'>
-                <li> <i  target="_blank" rel="noreferrer" onClick={handleIconClick}>  <IoMail size={20} color={isDarkMode ? 'green' : 'black'} /> </i> </li>
-               
-                </form>
-                <li> <a href='https://' target="_blank" rel="noreferrer"> <BsTwitter size={20} color={isDarkMode ? 'green' : 'black'}/> </a> </li>
+                <li><a href="https://github.com/Maximctrl" target="_blank" rel="noreferrer" aria-label="GitHub"><AiFillGithub size={20} color={isDarkMode ? 'green' : 'black'} /></a></li>
+                <li><a href="mailto:wisdomaajayi@gmail.com" aria-label="Email"><IoMail size={20} color={isDarkMode ? 'green' : 'black'} /></a></li>
             </ul>
         </div>
 

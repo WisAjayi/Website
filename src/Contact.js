@@ -1,78 +1,127 @@
-import React from 'react';
-import { AiFillGithub } from "react-icons/ai";
-import { BsTwitter } from "react-icons/bs";
-import { IoMail } from "react-icons/io5";
-import "./css/Contact.css"
+import React, { useState } from 'react';
+import { AiFillGithub } from 'react-icons/ai';
+import { IoMail } from 'react-icons/io5';
+import { FiArrowUpRight, FiCopy, FiCheck, FiFolder } from 'react-icons/fi';
+import './css/Contact.css';
 import Footer from './Footer';
 import Navbar from './Navbar';
 import { DarkModeProvider } from './DarkModeContext';
 
-function Contact (){
+const EMAIL = 'wisdomaajayi@gmail.com';
+const GITHUB_URL = 'https://github.com/Maximctrl';
 
-    
+const githubProjects = [
+  { name: 'NBA ML', url: 'https://github.com/WisAjayi/NBA-ML', host: 'github.com/WisAjayi/NBA-ML' },
+];
 
-    return(
-        <DarkModeProvider>
-        <div>
-        <Navbar />
+const liveProjects = [
+  { name: 'Daily Idiom', url: 'https://idiomaticexpressions.wisdomajayi.com/' },
+  { name: 'How Many Times', url: 'https://life.wisdomajayi.com/' },
+  { name: 'NBA ML', url: 'https://statsml.wisdomajayi.com/' },
+  { name: 'Photography', url: 'https://photography.wisdomajayi.com/' },
+].map((p) => ({ ...p, host: new URL(p.url).host }));
 
-        <div className="container" >
-        <div class="container-item">
-          <div class="title">Github</div>
-          <div class="final">@Maximctrl</div>
-
-            <h2>Github Projects</h2>
-
-          <ul class="features">
-            <li>NBA ML  <button> <a href='https://github.com/Maximctrl' target="_blank" rel="noopener noreferrer">View Project</a></button></li>
-    
-          </ul>
-          
-          <a href='https://github.com/WisAjayi/NBA-ML' target="_blank" rel="noopener noreferrer" style={{ cursor: 'pointer' }}>
-          <AiFillGithub size={20} color={'black'} />
+function ProjectList({ projects }) {
+  return (
+    <ul className="contact-projects">
+      {projects.map((p) => (
+        <li key={p.url}>
+          <a className="contact-project" href={p.url} target="_blank" rel="noopener noreferrer">
+            <span>
+              <span className="contact-project-name">{p.name}</span>
+              <span className="contact-project-host">{p.host}</span>
+            </span>
+            <FiArrowUpRight className="contact-project-arrow" aria-hidden="true" />
           </a>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
+function ContactContent() {
+  const [copied, setCopied] = useState(false);
 
-        </div>
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(EMAIL);
+    } catch {
+      // Fallback for browsers that block the Clipboard API
+      const field = document.createElement('textarea');
+      field.value = EMAIL;
+      field.setAttribute('readonly', '');
+      field.style.position = 'absolute';
+      field.style.left = '-9999px';
+      document.body.appendChild(field);
+      field.select();
+      document.execCommand('copy');
+      document.body.removeChild(field);
+    }
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
+  };
 
+  return (
+    <main className="contact-page">
+      <header className="contact-header">
+        <h1 className="contact-heading">Get in touch</h1>
+        <p className="contact-subheading">
+          Have a question, an idea, or a project in mind? Reach out, or have a look at what I've been building.
+        </p>
+      </header>
 
-        <div class="container-item">
-          <div class="title">Mail</div>
-          <h3 >wisdomaajayi@gmail.com</h3>
+      <div className="contact-grid">
+        <section className="contact-card">
+          <div className="contact-icon"><IoMail aria-hidden="true" /></div>
+          <h2 className="contact-card-title">Email</h2>
+          <p className="contact-card-text">The best way to reach me.</p>
+          <p className="contact-email">{EMAIL}</p>
+          <div className="contact-actions">
+            <a className="contact-btn contact-btn-primary" href={`mailto:${EMAIL}`}>
+              Send an email
+            </a>
+            <button type="button" className="contact-btn contact-btn-secondary" onClick={copyEmail}>
+              {copied ? <FiCheck aria-hidden="true" /> : <FiCopy aria-hidden="true" />}
+              {copied ? 'Copied' : 'Copy'}
+            </button>
+          </div>
+        </section>
 
-          <a href='mailto:wisdomaajayi@gmail.com' target="_blank" rel="noopener noreferrer" style={{ cursor: 'pointer' }}>
-          <IoMail size={20} color={'black'} />
-          </a>
-         
-        </div>
+        <section className="contact-card">
+          <div className="contact-icon"><AiFillGithub aria-hidden="true" /></div>
+          <h2 className="contact-card-title">GitHub</h2>
+          <p className="contact-card-text">Code, experiments and open-source work.</p>
+          <p className="contact-handle">@Maximctrl</p>
+          <div className="contact-actions">
+            <a className="contact-btn contact-btn-primary" href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
+              View profile
+            </a>
+          </div>
+          <h3 className="contact-subtitle">Repositories</h3>
+          <ProjectList projects={githubProjects} />
+        </section>
 
-
-        <div class="container-item">
-          <div class="title">Projects</div>
-
-          <ul class="features">
-            <li>Daily Idiom <button> <a href='https://idiomaticexpressions.wisdomajayi.com/' target="_blank" rel="noopener noreferrer">View Project</a></button></li>
-            <li>How Many Times <button> <a href='https://life.wisdomajayi.com/' target="_blank" rel="noopener noreferrer">View Project</a> </button></li>
-            <li>NBA ML  <button> <a href='https://statsml.wisdomajayi.com/' target="_blank" rel="noopener noreferrer">View Project</a> </button></li>
-            <li>Photography  <button> <a href='https://photography.wisdomajayi.com/' target="_blank" rel="noopener noreferrer">View Project</a> </button></li>
-
-    
-          </ul>
-
-
-          <a href='https://twitter.com/' target="_blank" rel="noopener noreferrer" style={{ cursor: 'pointer' }}>
-          <BsTwitter size={20} color={'black'} />
-          </a>
-
-
-        </div>
-
+        <section className="contact-card">
+          <div className="contact-icon"><FiFolder aria-hidden="true" /></div>
+          <h2 className="contact-card-title">Projects</h2>
+          <p className="contact-card-text">Live sites and apps I've built.</p>
+          <ProjectList projects={liveProjects} />
+        </section>
       </div>
+    </main>
+  );
+}
 
-      <Footer />
+function Contact() {
+  return (
+    <DarkModeProvider>
+      <div>
+        <Navbar />
+        <ContactContent />
+        <Footer />
       </div>
     </DarkModeProvider>
-    );
-};
+  );
+}
 
 export default Contact;

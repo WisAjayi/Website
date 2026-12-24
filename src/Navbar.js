@@ -9,9 +9,10 @@ const [isSticky, setIsSticky] = useState(false);
 
 useEffect(() => {
   const handleScroll = () => {
-    const isTop = window.scrollY < 0;
-    setIsSticky(!isTop);
+    setIsSticky(window.scrollY > 0);
   };
+
+  handleScroll();
 
   window.addEventListener('scroll', handleScroll);
 
@@ -38,6 +39,9 @@ useEffect(() => {
         </li>
         <li className="nav-item">
           <Link to="/articles" target='_blank' rel="noreferrer" className="nav-link">Articles</Link>
+        </li>
+        <li className="nav-item">
+          <Link to="/reading-list" target='_blank' rel="noreferrer" className="nav-link">Reading List</Link>
         </li>
       </ul>
     </nav>

@@ -6,6 +6,7 @@ import reportWebVitals from './reportWebVitals';
 import App from './App';
 import Article from './Articles';
 import Contact from './Contact';
+import ReadingList from './ReadingList';
 
 
 
@@ -19,6 +20,7 @@ root.render(
   <Route path="/" element={<App />} />
   <Route path="/articles" element={<Article />} />
   <Route path="/contacts" element={<Contact />} />
+  <Route path="/reading-list" element={<ReadingList />} />
   </Routes>
 
   </BrowserRouter>
