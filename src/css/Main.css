@@ -1,5 +1,8 @@
 .App {
     text-align: center;
+    box-sizing: border-box;
+    /* Same height as the Articles page, so the footer starts below the screen */
+    min-height: calc(100vh + 40px);
 }
 
   
@@ -146,6 +149,8 @@
 .div-container {
   display: flex;
   flex-direction: row;
+  border-top: 1px solid #e6e6e6;
+  padding: 24px 0;
 }
 
 
