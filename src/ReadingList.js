@@ -24,6 +24,7 @@ const readingList = {
       { title: 'The Divine Comedy', author: 'Dante Alighieri' },
       { title: 'The Communist Manifesto', author: 'Karl Marx and Friedrich Engels' },
       { title: 'Capital', author: 'Karl Marx' },
+      { title: 'Tap Dancing to Work', author: 'Carol J. Loomis' },
     ],
   },
   2027: {
