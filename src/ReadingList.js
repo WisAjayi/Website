@@ -22,6 +22,8 @@ const readingList = {
       { title: 'Rabid', author: 'Bill Wasik' },
       { title: 'Beyond Stoicism', author: 'Gregory Lopez' },
       { title: 'The Divine Comedy', author: 'Dante Alighieri' },
+      { title: 'The Communist Manifesto', author: 'Karl Marx and Friedrich Engels' },
+      { title: 'Capital', author: 'Karl Marx' },
     ],
   },
   2027: {
